@@ -68,7 +68,7 @@ O Spotify, um serviço líder de streaming de música, oferece vários aplicativ
 
 *Nota*: Versão gratuita: disponível com anúncios, permitindo acesso a todo o catálogo sem custo.
 
-## Disponibilidade
+## 3. Disponibilidade
 
 Desde maio de 2014, o Spotify está disponível para iOS, Android, Windows 10 Mobile, Boxee, Linux, MeeGo, Microsoft Windows, Openpandora, OS X, Roku, S60 (Symbian), Samsung Smart TV, Sonos, HEOS by Denon, PlayStation 4, PlayStation 3, Squeezebox, Telia Digital-tv, TiVo, WD TV, webOS e Windows Phone.
 A versão da plataforma de Streaming para Xbox One só foi lançada em 2017.
@@ -82,7 +82,7 @@ A versão da plataforma de Streaming para Xbox One só foi lançada em 2017.
 | Possibilidade de ouvir offline no plano Premium. | Dependência de conexão à internet na versão gratuita. |
 | Integração com dispositivos e assistentes de voz (Alexa, Google Assistant, etc.). | Preço do plano Premium pode ser considerado alto para alguns usuários. |
 
-## 3. Conclusão
+## 4. Conclusão
 
 O Spotify transformou o consumo de música, democratizando o acesso e criando um ecossistema global, mas ainda enfrenta desafios relacionados a remuneração de artistas, diversidade e impacto cultural.
 
